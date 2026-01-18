@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Calculator</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <h1>Online Calculator</h1>
+
+    <p>Welcome to the online calculator! Please click <a href="userManual.pdf" target="_blank">here</a> to view the user manual.</p>
+
+    <div id="calculator">
+
+        <div id="calculator1">
+            <div id="display">Please select Clear to start!</div>
+            <button id="clear" onclick="clearDisplay()">C</button>
+        </div>
+
+        <div id="calculator2">
+            <button onclick="displayValue('7')">7</button>
+            <button onclick="displayValue('8')">8</button>
+            <button onclick="displayValue('9')">9</button>
+            <button id="operator" onclick="displayValue('/')">/</button>
+            <button onclick="displayValue('4')">4</button>
+            <button onclick="displayValue('5')">5</button>
+            <button onclick="displayValue('6')">6</button>
+            <button id="operator" onclick="displayValue('*')">x</button>
+            <button onclick="displayValue('1')">1</button>
+            <button onclick="displayValue('2')">2</button>
+            <button onclick="displayValue('3')">3</button>
+            <button id="operator" onclick="displayValue('+')">+</button>
+            <button onclick="displayValue('0')">0</button>
+            <button onclick="displayValue('.')">.</button>
+            <button id="operator" onclick="calculate()">=</button>
+            <button id="operator" onclick="displayValue('-')">-</button>
+        </div>
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
